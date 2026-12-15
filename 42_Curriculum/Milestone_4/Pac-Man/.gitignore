@@ -1,0 +1,33 @@
+# PAC-MAN
+highscores.json
+
+# Dont ignore
+!.gitignore
+
+# VSCODE
+.vscode
+
+# PYTHON
+__pycache__/
+
+# CACHE
+.mypy_cache/
+.pytest_cache/
+
+# VIRTUAL ENVIRONMENTS
+.venv/
+venv/
+
+# Packaging stuff
+build/
+builds/
+dist/
+*.zip
+
+# Data folder
+data
+
+# Extra Stuff
+.DS_Store
+.ruff_cache
+

@@ -1,0 +1,10 @@
+{
+    "highscore_file_name": "highscore.json",
+    "lives": 3,
+    "total_levels": 10,
+    "total_pacgum": 42,
+    "pacgum_points": 10,
+    "super_pacgum_points": 50,
+    "ghost_points": 200,
+    "retro_shader": "on"
+}
