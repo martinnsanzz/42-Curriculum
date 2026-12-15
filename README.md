@@ -16,4 +16,4 @@
 | 3 | **[Fly-in](https://github.com/martinnsanzz/Fly-in)** | ![P](https://img.shields.io/badge/78%25-P-108000) ![JavaScript](https://img.shields.io/badge/16%25-js-orange) | ![Score](https://img.shields.io/badge/125%25-Success-2ea44f) | 02/11/2026 | Drones are interesting. |
 | 4 | **[Pac-Man](https://github.com/martinnsanzz/Pac-Man)** | ![P](https://img.shields.io/badge/100%25-P-108000) | ![Score](https://img.shields.io/badge/100%25-Success-2ea44f) | 15/12/2026 | Ghosts! More ghosts! |
 | 4 | Net Practice | ![C](https://img.shields.io/badge/100%25-C-00599C) | ![Score](https://img.shields.io/badge/Not%20Started-red) | N/A |  Discover the basics of networking! |
-| 4 | RAG | ![P](https://img.shields.io/badge/100%25-P-108000) | ![Score](https://img.shields.io/badge/Not%20Started-red) | N/A | Will you answer my questions? |
+| 4 | **[RAG](https://github.com/martinnsanzz/RAG-against-the-machine)** | ![P](https://img.shields.io/badge/100%25-P-108000) | ![Score](https://img.shields.io/badge/Not%20Started-red) | N/A | Will you answer my questions? |
