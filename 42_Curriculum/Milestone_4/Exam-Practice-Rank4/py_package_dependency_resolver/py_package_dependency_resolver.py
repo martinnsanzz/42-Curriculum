@@ -8,7 +8,6 @@ def package_dependency_resolver(packages: dict[str, list[str]]) -> list[str]:
             if name in order:
                 continue
             if all(dep in order or dep not in packages for dep in packages[name]):
-                print(name)
                 ready.append(name)
 
         if not ready:

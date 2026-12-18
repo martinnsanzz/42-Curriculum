@@ -3,7 +3,7 @@ def sliding_window_maximum(nums: list[int], k: int) -> list[int]:
         return []
     elif k == 1:
         return nums
-    
+
     maximum_nums = []
 
     for i in range(len(nums)):

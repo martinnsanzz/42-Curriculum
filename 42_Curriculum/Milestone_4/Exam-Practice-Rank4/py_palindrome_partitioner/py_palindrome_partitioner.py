@@ -1,5 +1,4 @@
 def is_palindrome(text: str) -> bool:
-    print(text)
     return text == text[::-1]
 
 def palindrome_partitioner(s: str) -> int:
